@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: GENERATOR CP TP DAN ATP",
+  "description": "AI-powered curriculum generator for Kurikulum Merdeka, specifically designed for SD/MI/MTs/MA institutions. Generates ATP, Assessments, and Semester Programs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
